@@ -1,4 +1,5 @@
 # ONE | Agente de IA conectado a Telegram
+Proyecto realizado por Angelica Flores como parte de la formación ONE | Inmersión Agentes de IA.
 
 Proyecto desarrollado durante el curso **ONE | Inmersión Agentes de IA**, donde se construyó un agente de inteligencia artificial utilizando flujos automatizados, conexión con Telegram, memoria por usuario, base de datos, RAG, embeddings y pruebas de seguridad mediante prompts.
 
