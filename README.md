@@ -85,14 +85,3 @@ Algunos de los principales aprendizajes fueron:
 - Cómo realizar pruebas para detectar vulnerabilidades en prompts.
 - Cómo aplicar medidas básicas de seguridad en agentes inteligentes.
 
-## 🙌 Agradecimientos
-
-Agradezco especialmente a:
-
-- **Christian Paul Velasco Algaranaz**
-- **Eric Monné Fraga de Oliveira**
-- **Giovani Polonio Ticianelli**
-
-Por guiarnos paso a paso durante la inmersión y enseñarnos todo lo necesario para construir, comprender y mejorar agentes de inteligencia artificial aplicados a casos reales.
-
-También agradezco a **Alura Latam**, **Oracle Next Education** y a la comunidad que acompañó este proceso de aprendizaje.
